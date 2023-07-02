@@ -47,6 +47,11 @@ Update the **major**, **minor**, and/or **patch** number, located in the ```__ve
   ```
 
 #### 4. Create and Publish Anaconda Packages
+* If you haven't already, install conda-build and anaconda-client onto a new or existing conda environment:
+  ```bash
+    $ conda create --name <bmtk-build-env> conda-build anaconda-client
+    $ conda activate <bmtk-build-env>
+  ```
 * Pull the latest version of bmtk develop/release branch to your local machine.
 * Go to .conda/ directory
 * Build the packages (\*.tar.bz2 files) for your local machine architecture (usually osx-64 or linux-64) using the conda-build recipes (in the recipes/ directory) into the conda-bld folder
