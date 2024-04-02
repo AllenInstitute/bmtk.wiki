@@ -41,6 +41,31 @@ Update the **major**, **minor**, and/or **patch** number, located in the ```__ve
   ```bash
     $ check-wheel-contents dist/bmtk-*.whl
   ```
+* You will need to set-up a `$HOME/.pypirc` file in order to upload to pypi with a token (or password if available)
+```
+[distutils]
+index-server =
+    pypi
+    testpypi
+    bmtk
+
+[pypi]
+repository = https://upload.pypi.org/legacy/
+username = __token__
+password = <TOKEN>
+
+[testpypi]
+repository = https://test.pypi.org/legacy/
+username = __token__
+password = <TOKEN>
+
+[bmtk]
+repository = https://upload.pypi.org/legacy
+username = __token__
+password = <TOKEN>
+```
+The \<TOKEN\> values are generated online: https://pypi.org/manage/account/, or get from project manager
+
 * Upload to PyPI using twine:
   ```bash
     $ python -m twine upload dist/bmtk-{VER}-*
