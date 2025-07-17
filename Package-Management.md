@@ -81,7 +81,7 @@ The \<TOKEN\> values are generated online: https://pypi.org/manage/account/, or 
 * Go to .conda/ directory
 * Build the packages (\*.tar.bz2 files) for your local machine architecture (usually osx-64 or linux-64) using the conda-build recipes (in the recipes/ directory) into the conda-bld folder
   ```bash
-    $ conda build --output-folder conda-bld recipes/
+    $ conda build --output-folder conda-bld recipes/ --package-format "tar.bz2"
   ```
 * Create packages for other architectures
   ```bash
